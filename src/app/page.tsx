@@ -1,5 +1,5 @@
-import { DecisionSetupCard } from "@/components/DecisionSetupCard";
+import { SherryGlass } from "@/components/SherryGlass";
 
 export default function Home() {
-  return <DecisionSetupCard />;
+  return <SherryGlass />;
 }
