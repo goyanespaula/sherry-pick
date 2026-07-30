@@ -9,7 +9,7 @@ type AppShellProps = {
 
 export function AppShell({ children }: AppShellProps) {
   return (
-    <main className="relative min-h-dvh overflow-hidden">
+    <main className="relative min-h-dvh">
       <div className="fixed inset-0 bg-black" />
       <div className="relative flex min-h-dvh items-center justify-center">
         <StarField />
